@@ -1,0 +1,7 @@
+Origin: Javisrepo
+Label: Javisrepo
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm
+Components: main
+Description: Free jailbreak tweaks and utilities.
